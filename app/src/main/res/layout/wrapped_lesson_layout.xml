@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/unwrappedLessonLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginTop="6dp">
+
+    <TextView
+        android:id="@+id/lessonNumberText"
+        android:layout_width="10dp"
+        android:minWidth="10dp"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:fontFamily="@font/montserrat_light"
+        android:text="I"
+        android:textSize="20sp"
+        android:layout_weight="0.1"
+        android:textColor="#858585">
+
+    </TextView>
+
+    <RelativeLayout
+        android:id="@+id/lessonPanel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#222222"
+        android:paddingBottom="15dp"
+        android:paddingTop="5dp"
+        android:paddingHorizontal="15dp"
+        android:layout_weight="0.9"
+        android:layout_marginRight="30dp"
+        >
+
+        <LinearLayout
+            android:id="@+id/lessonHeaderLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_weight="0.9"
+                android:layout_marginEnd="10dp">
+
+                <TextView
+                    android:id="@+id/lessonTimeText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.5"
+                    android:fontFamily="@font/montserrat_light_italic"
+                    android:gravity="bottom"
+                    android:text="9:40 - 11:15"
+                    android:textColor="#858585"
+                    android:textSize="14sp">
+
+                </TextView>
+
+                <TextView
+                    android:id="@+id/lessonClassroomText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.5"
+                    android:fontFamily="@font/montserrat_light_italic"
+                    android:gravity="bottom|end"
+                    android:text="ДОТ Сферум"
+                    android:textColor="#858585"
+                    android:textSize="14sp">
+
+                </TextView>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/lessonDownArrow"
+                android:layout_width="0dp"
+                android:minWidth="28dp"
+                android:layout_height="28dp"
+                android:layout_weight="0.1"
+                app:srcCompat="@drawable/down_arrow" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/lessonNameText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/lessonHeaderLayout"
+            android:fontFamily="@font/montserrat"
+            android:text="Инструментальные средства..."
+            android:textColor="#D9D9D9"
+            android:textSize="16sp"
+            android:textStyle="bold">
+
+        </TextView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/lessonNameText"
+            android:layout_marginTop="7dp"
+            android:orientation="horizontal"
+            >
+
+            <TextView
+                android:id="@+id/lessonTeacherText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="start"
+                android:text="Олюнина П.С."
+                android:fontFamily="@font/montserrat_light_italic"
+                android:textColor="#858585"
+                android:textSize="14sp"
+                android:visibility="gone">
+
+            </TextView>
+
+            <TextView
+                android:id="@+id/lessonClassroomDownText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end"
+                android:text="ДОТ Сферум"
+                android:fontFamily="@font/montserrat_light_italic"
+                android:textColor="#858585"
+                android:textSize="14sp"
+                android:visibility="gone">
+
+            </TextView>
+
+        </LinearLayout>
+    </RelativeLayout>
+
+</LinearLayout>

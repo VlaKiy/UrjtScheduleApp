@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/linearLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/lessonNumberText"
+        android:layout_width="10dp"
+        android:minWidth="10dp"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="I"
+        android:textSize="24sp"
+        android:layout_weight="0.1">
+
+    </TextView>
+
+    <RelativeLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#222222"
+        android:paddingBottom="20dp"
+        android:paddingTop="10dp"
+        android:paddingHorizontal="15dp"
+        android:layout_weight="0.9"
+        android:layout_marginRight="30dp">
+
+        <TextView
+            android:id="@+id/lessonTimeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="9:40 - 11:15"
+            android:textColor="#858585"
+            android:textSize="16sp">
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/lessonNameText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/lessonTimeText"
+            android:text="Инструментальные средства разработки программного обеспечения"
+            android:textColor="#D9D9D9"
+            android:textSize="18sp">
+
+        </TextView>
+
+        <RelativeLayout
+            android:id="@+id/rectangleUnderLessonName"
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_below="@+id/lessonNameText"
+            android:layout_marginTop="4dp"
+            android:background="#858585">
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/rectangleUnderLessonName"
+            android:layout_marginTop="4dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/lessonTeacherText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="start"
+                android:text="Олюнина П.С."
+                android:textColor="#858585"
+                android:textSize="16sp">
+
+            </TextView>
+
+            <TextView
+                android:id="@+id/lessonClassroomText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end"
+                android:text="ДОТ Сферум"
+                android:textColor="#858585"
+                android:textSize="16sp">
+
+            </TextView>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</LinearLayout>

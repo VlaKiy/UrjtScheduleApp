@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <RelativeLayout
+        android:id="@+id/contentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/settingsLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/loadingImage"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:layout_alignTop="@+id/scrollView2"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            app:srcCompat="@drawable/animated_splash_icon"
+            android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/groupNameText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="30dp"
+            android:gravity="center_horizontal"
+            android:text=""
+            android:fontFamily="@font/montserrat_medium"
+            android:textSize="30sp"
+            android:textColor="#D9D9D9"/>
+
+        <TextView
+            android:id="@+id/dayOfWeekText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:textSize="24sp"
+            android:textColor="#939393"
+            android:layout_marginTop="0dp"
+            android:fontFamily="@font/montserrat_light"
+            android:text=""
+            android:layout_below="@+id/groupNameText"/>
+
+        <ScrollView
+            android:id="@+id/scrollView2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/dayOfWeekText"
+            android:layout_marginTop="10dp">
+
+            <LinearLayout
+                android:id="@+id/lessonsLayout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/randomText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="">
+
+                </TextView>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/settingsLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#161616"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/getScheduleButton"
+            android:layout_marginBottom="23dp"
+            android:gravity="center_horizontal"
+            android:orientation="horizontal"
+            android:paddingVertical="10dp">
+
+            <Spinner
+                android:id="@+id/groupsSpinner"
+                android:layout_width="170dp"
+                android:layout_height="51dp"
+                android:visibility="gone"/>
+
+            <Spinner
+                android:id="@+id/daysOfWeekSpinner"
+                android:layout_width="170dp"
+                android:layout_height="51dp"
+                android:layout_marginStart="20dp"
+                android:visibility="gone"/>
+
+            <Button
+                android:id="@+id/tryLoadScheduleButton"
+                android:layout_width="200dp"
+                android:layout_height="80dp"
+                android:text="Попробовать снова"
+                android:fontFamily="@font/montserrat_medium"
+                android:textSize="18sp"
+                android:visibility="gone"
+                >
+
+            </Button>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/getScheduleButton"
+            android:layout_width="100dp"
+            android:layout_height="76dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginHorizontal="80dp"
+            android:layout_marginBottom="20dp"
+            android:text="Показать"
+            android:textSize="20sp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

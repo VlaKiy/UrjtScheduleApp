@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.App" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+
+    <!-- Theme for the Splash Screen -->
+    <style name="Theme.MyApp.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/white</item>  <!-- Фон сплэшскрина -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/animated_splash_icon</item> <!-- Иконка, которая анимируется (если нужно) -->
+        <item name="windowSplashScreenAnimationDuration">200</item> <!-- Длительность анимации (в миллисекундах) -->
+        <item name="postSplashScreenTheme">@style/Theme.App</item> <!-- Тема, которую нужно применить после сплэшскрина -->
+    </style>
+</resources>
